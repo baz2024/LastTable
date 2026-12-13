@@ -24,7 +24,7 @@ LastTable menus are visual — photos and prices up front — and the Cinematic 
 
 - The Growth Manager is included in the **Growth plan at €29/month** (VAT excluded), which carries a monthly allowance of promotional credits.
 - **AI Pro at €79/month** lets it run fully autonomously within budgets the owner approves in advance.
-- A diner who is genuinely new to the restaurant and comes through a Growth Manager offer costs **20 credits (about €2 at pack rates)** — only when they complete their visit. Returning customers are never an acquisition charge, and a proposal that brings nobody costs nothing.
+- A table of diners who are genuinely new to the restaurant and come through a Growth Manager offer costs **20 credits (about €2 at pack rates)** — one charge per table, however large the group, and only when they complete their visit. Returning customers are never an acquisition charge, and a proposal that brings nobody costs nothing.
 - The owner sets a weekly cap: a hard limit the Growth Manager cannot raise. It never changes prices, never issues refunds, and can be paused in one tap.
 
 ## See also
